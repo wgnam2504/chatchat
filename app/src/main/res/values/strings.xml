@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ChatTutorial</string>
+    <string name="title_activity_channel">ChannelActivity</string>
+    <string name="title_activity_user_repository">UserRepository</string>
+</resources>
